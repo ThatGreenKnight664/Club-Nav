@@ -361,9 +361,9 @@ button:focus-visible{
   top:-100px;
   z-index: 100;
 }
-/* .skip-link:focus{
-  top:12;
-} */
+.skip-link:focus{
+  top:12px;
+}
 
 /* ==========================================================
    PART 2: STICKY HEADER AND JUMP LINKS
