@@ -14,7 +14,13 @@ toggle.addEventListener('click', () => {
 
 
 // P3: Open and close the "More" dropdown
+const toggle2 = document.querySelector('.sub-toggle');
+const nav2 = document.querySelector('.submenu');
 
+toggle2.addEventListener('click', () => {
+  const isOpen = nav2.classList.toggle('open');
+  toggle2.setAttribute('aria-expanded', isOpen);
+});
 
 // S1 (stretch): Press Escape to close the menus
 

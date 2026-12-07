@@ -325,7 +325,7 @@ main:focus {
    ========================================================== */
 
 /* F1: You are here */
-.main-nav[aria-current="page"]{
+.main-nav a[aria-current="page"]{
   background-color: #cefcca;
   color:#21641f;
 }
@@ -386,13 +386,41 @@ button:focus-visible{
    ========================================================== */
 
 /* P1: Breadcrumbs */
-
+.breadcrumbs li + li::before{
+  content: "\203A";
+}
+.submenu{
+  position: absolute;
+}
+.submenu.open{
+  display: block;
+}
+@media (min-width=900px){
+  .has-sub{
+    position: relative;
+  }
+  .submenu{
+    position: absolute;
+    top:100%;
+    right:0;
+    width: 180px;
+    z-index: 20;
+  }
+}
 
 /* P2: Dropdown menu, CSS (the JavaScript is in js/nav.js) */
 
 
 /* P4: Footer navigation */
-
+.footer-nav{
+  display: grid;
+  grid-template-columns: repeat(1, 24px);
+}
+@media (min-width:600px){
+  .footer-nav{
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
 
 /* ==========================================================
    STRETCH (only after everything above is done and pushed)
